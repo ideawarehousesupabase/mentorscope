@@ -142,7 +142,7 @@ export function LoginPage() {
               </Button>
             </form>
 
-            <div className="mt-5 flex flex-col gap-2 border-t pt-4 text-center text-sm text-muted-foreground">
+            <div className="mt-5 border-t pt-4 text-center text-sm text-muted-foreground">
               <span>
                 Don&apos;t have an account yet?{" "}
                 <Link
@@ -151,10 +151,6 @@ export function LoginPage() {
                 >
                   Create Account
                 </Link>
-              </span>
-              <span className="text-xs">
-                Mentees submit feedback directly via their relationship feedback
-                link without signing in.
               </span>
             </div>
           </CardContent>
